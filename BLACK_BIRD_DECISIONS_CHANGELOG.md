@@ -2,6 +2,30 @@
 
 This file is the canonical project log. Keep it in the repository root. Update it after every Claude Code round.
 
+## 2026-07-03 — Update Author section bio
+
+Branch: `claude/update-author-section-t7jqj7`
+Base file: `index.html`
+
+### Decision
+
+Replace the Author bio in the About chamber with new author-supplied text. The old bio framed the author through disciplines and institutional credentials. The new text centres on a recurring question — the moment a source is alive before it resolves — and traces that across media before landing at The Black Bird.
+
+### Changed files
+
+- `index.html` — `#about-author .prose p` text replaced
+- `BLACK_BIRD_DECISIONS_CHANGELOG.md` — this entry
+
+### Commands run
+
+None required; static text change only.
+
+### Known risks
+
+None. No behaviour, layout, ontology, or data changed.
+
+---
+
 ## 2026-06-29 — Fix mobile About Field return
 
 Branch: `claude/mobile-about-field-return`
