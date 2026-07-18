@@ -1,65 +1,31 @@
-# The Black Bird
+# The Black Bird — Development Lab
 
-A single-file D3/SVG speculative research poem interface.
+This repository preserves development and experimental work behind *The Black Bird*. It is not the canonical public artifact and should not be cited as the released work.
 
-## Stack
+**Canonical live work:** https://poem.theblackbirdfield.com/  
+**Canonical public source archive:** https://github.com/mozareeduge/the-black-bird  
+**Portfolio entry:** https://theblackbirdfield.com/works/the-black-bird/
 
-- `index.html` — single-file canonical build
-- D3 v7.9.0 — **vendored locally** at `vendor/d3.v7.9.0.min.js` for deployment reliability; no CDN dependency
-- Playwright — smoke testing (Chromium only)
+## Status
 
-## Run locally
+The lab contains intermediate structures, superseded interface states, experiments, and development documentation produced while the work was being built. They are retained as construction history and as material for future experiments.
 
-Open `index.html` in a browser, or serve the directory root with any static file server so relative paths resolve.
+The released poem, current citation record, rights notice, research annex, and public documentation live in `mozareeduge/the-black-bird`. Current public behavior must be checked there rather than inferred from this lab.
 
-## Tests
+## Working locally
 
-```
-npm install
-npm test
-```
+Individual experiments may have their own instructions. For the root static interface, open `index.html` in a modern browser or serve the repository root:
 
-Tests use Playwright with Chromium. All smoke scenarios run against `index.html`; no network requests to cdnjs are expected or permitted.
-
-## Deployment — GitHub Pages
-
-The repo is ready to publish directly from the branch root. No build step required.
-
-### Enable GitHub Pages (UI steps)
-
-1. Open the repository on GitHub.
-2. Go to **Settings** → **Pages** (left sidebar).
-3. Under **Source**, select **Deploy from a branch**.
-4. **Branch**: choose `claude/inspiring-euler-2fakpj` (the current working branch) or `main` once merged.
-5. **Folder**: `/ (root)`.
-6. Click **Save**.
-
-GitHub will build and publish within ~1 minute. The live URL will be:
-
-```
-https://mozareeduge.github.io/Claude-Playground-/
+```bash
+python3 -m http.server 8000
 ```
 
-(GitHub Pages URLs are case-sensitive and match the repository name exactly.)
+No branch in this repository should be configured as the canonical public deployment of *The Black Bird* without a new explicit decision.
 
-### What gets served
+## Citation and rights
 
-`index.html` at the repo root is the entry point. `vendor/d3.v7.9.0.min.js` is loaded by a relative path (`vendor/d3.v7.9.0.min.js`) and will resolve correctly under the Pages subdirectory URL.
+Do not cite this lab as the artwork. Use the citation record in the canonical repository:
 
-## Custom Domain — Later
+https://github.com/mozareeduge/the-black-bird/blob/main/CITATION.cff
 
-A custom domain can be configured after the GitHub Pages URL is confirmed working. No `CNAME` file or DNS records are needed yet.
-
-**Recommended low-cost setup when ready:**
-- **Registrar**: Cloudflare Registrar (at-cost pricing, no markup).
-- **DNS / CDN**: Cloudflare DNS (free tier).
-- **Hosting**: GitHub Pages (free).
-
-**Preferred canonical domain style**: `www.<chosen-domain>` as canonical, with the apex/root domain redirecting to `www`. Cloudflare handles the apex redirect without requiring a separate server.
-
-**Steps when a domain is chosen:**
-1. Add the custom domain in GitHub → Settings → Pages → Custom domain.
-2. GitHub auto-creates a `CNAME` file in the repo.
-3. Add Cloudflare DNS records (four GitHub Pages A records for apex, one CNAME for `www`).
-4. Enable Cloudflare proxying for the `www` record.
-5. GitHub will issue a free TLS certificate via Let's Encrypt within minutes.
+Copyright © 2026 Mohammad Zare. Development materials remain subject to the rights notices attached to the canonical work and to any file-specific third-party notices.
